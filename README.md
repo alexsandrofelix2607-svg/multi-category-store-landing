@@ -36,7 +36,7 @@ O foco é ser 100% responsivo e moderno.
 
 ## 👨‍💻 Autor
 *Alexsandro Felix*
-- GitHub: [@alexsandrofelix2607-svg](https://github.com/alexsandrofelix2607-svg)
+- GitHub: [@alexsandrofelix2607-svg](https://github.com/alexsandrofelix2607-svg/multi-category-store-landing)
 
 ---
 Feito com ❤️ durante o DevClub
