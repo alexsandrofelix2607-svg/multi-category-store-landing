@@ -1,9 +1,8 @@
 # Multi Category Store Landing 🛍️
 
-Landing page responsiva com busca e filtro por categoria. Digite "Cafeteria" ou "Mercado" para filtrar produtos. 
-para lojas com múltiplas categorias. 
-
+Landing page responsiva para lojas de múltiplas categorias, com busca e filtro de produtos — por exemplo, para Cafeteria ou Mercado.
 ## 📌 Sobre o Projeto
+
 Este site foi criado para servir como modelo de landing page para comércios como: 
 Cafeteria, Mercado, etc. 
 O foco é ser 100% responsivo e moderno.
