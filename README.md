@@ -29,9 +29,12 @@ O foco é ser 100% responsivo e moderno.
 2. Abra o arquivo index.html no seu navegador
 
 ## 📁 Estrutura do Projeto
+- `index.html` - página principal
+- `style.css` - estilos
+- `scripts.js` - scripts
+- `assets/` - imagens do projeto
 
 ## 📸 Preview
-![Preview do Projeto]
 <img src="https://github.com/alexsandrofelix2607-svg/multi-category-store-landing/blob/master/assets/monitor.jpeg?raw=true" />
 
 ## 👨‍💻 Autor
