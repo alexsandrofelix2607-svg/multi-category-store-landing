@@ -1,6 +1,11 @@
 # Multi Category Store Landing 🛍️
 
 Landing page responsiva para lojas de múltiplas categorias, com busca e filtro de produtos — por exemplo, para Cafeteria ou Mercado.
+
+## 🔗 Demonstração
+
+[Acesse a versão publicada do projeto](https://alexsandrofelix2607-svg.github.io/multi-category-store-landing/)
+
 ## 📌 Sobre o Projeto
 
 Este site foi criado para servir como modelo de landing page para comércios como: 
@@ -8,6 +13,7 @@ Cafeteria, Mercado, etc.
 O foco é ser 100% responsivo e moderno.
 
 ## 🛠️ Tecnologias Utilizadas
+
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
